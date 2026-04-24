@@ -1,0 +1,32 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+
+# Go build cache
+*.test
+*.out
+
+# Environment / secrets
+.env
+.env.*
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# k6 results
+k6/results/
+
+# Terraform
+deployments/terraform/.terraform/
+deployments/terraform/*.tfstate
+deployments/terraform/*.tfstate.backup
+deployments/terraform/*.tfvars
